@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PixelStock – Free Images</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📸 PixelStock</h1>
+  <input type="text" id="search" placeholder="Search free images...">
+  <button onclick="openUpload()">Upload Image</button>
+</header>
+
+<section id="gallery" class="gallery"></section>
+
+<!-- Upload Modal -->
+<div class="modal" id="uploadModal">
+  <div class="modal-box">
+    <h3>Upload Free Image</h3>
+    <input type="file" id="imgInput" accept="image/*">
+    <button onclick="uploadImage()">Upload</button>
+    <button onclick="closeUpload()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
